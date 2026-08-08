@@ -1,0 +1,29 @@
+---
+title: "Technology, Geography, and Trade（2002）"
+author: "ZYJ"
+date: today
+format:
+  pdf:
+    documentclass: article
+    include-in-header:
+      text: |
+        \usepackage{indentfirst}
+    toc: true
+    number-sections: true
+    colorlinks: true
+indent: true
+jupyter: python3
+---
+
+# Introduction
+We develop a Ricardian trade model that incorporates realistic geographic features into general equilibrium. It delivers simple structural equations for bilateral trade with parameters relating to absolute advantage, to comparative advantage (promoting trade), and to geographic barriers (resisting it). We estimate the parameters with data on bilateral trade in manufactures, prices, and geography from 19 OECD countries in 1990. We use the model to explore various issues such as the gains from trade, the role of trade in spreading the benefits of new technology, and the effects of tariff reduction.
+
+Section 2, which follows, sets out our model of trade, conditioning on input costs around the world. It delivers relationships connecting bilateral trade flows to prices as well as to geographic barriers, technology, and input costs. We explore empirically the trade-price relationship in Section 3. In Section 4 we complete the theory, closing the model to determine input costs. With the full model in hand, Section 5 follows several approaches to estimating its parameters. Section 6 uses the quantified model to explore the counterfactual scenarios listed above. Section 7 concludes.
+
+
+
+# a model of technology, prices, and trade flows
+
+$$
+p_{ni}(j) = \left(\frac{c_i}{z_i(j)}\right)d_{ni}
+$$
